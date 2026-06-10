@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activity_levels">
+        <item>Sedentary (Little/No Exercise)</item>
+        <item>Light (Exercise 1-3 days/week)</item>
+        <item>Moderate (Exercise 3-5 days/week)</item>
+        <item>Active (Exercise 6-7 days/week)</item>
+        <item>Very Active (Hard Exercise Daily)</item>
+    </string-array>
+</resources>
